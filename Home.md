@@ -1,6 +1,7 @@
 Welcome to the database-guardian wiki!
 
 # database-guardian
+This is the first version of SQLServer Module. Working on a similar script for MySQL and should be out soon.
 
 ## SQLServer Module
 
